@@ -47,7 +47,7 @@ $(function () {
     Typed js Active
 =========================================================================*/
     $(".typed").typed({
-        strings: ["Digital Marketing Executive.", "Social Media Strategist.", "Content Planner."],
+        strings: ["Digital Marketing Executive.", "Paid Advertising Specialist.", "Social Media Strategist.", "Content Planner."],
         loop: true,
         typeSpeed: 100
     });
@@ -91,30 +91,32 @@ $(function () {
 /*=========================================================================
     Testimonial Carousel
 =========================================================================*/
-    $('#testimonial-carousel').owlCarousel({
-        loop: true,
-        margin: 10,
-        center: false,
-        autoplay: true,
-        smartSpeed: 500,
-        nav: false,
-        navText: ['<i class="fa fa-caret-left"></i>', '<i class="fa fa-caret-right"></i>'],
-        dots: true,
-        responsive : {
-            0 : {
-                items: 1
-            },
-            480 : {
-                items: 1,
-            },
-            768 : {
-                items: 2,
-            },
-            992 : {
-                items: 2,
+    if ($('#testimonial-carousel').length) {
+        $('#testimonial-carousel').owlCarousel({
+            loop: true,
+            margin: 10,
+            center: false,
+            autoplay: true,
+            smartSpeed: 500,
+            nav: false,
+            navText: ['<i class="fa fa-caret-left"></i>', '<i class="fa fa-caret-right"></i>'],
+            dots: true,
+            responsive : {
+                0 : {
+                    items: 1
+                },
+                480 : {
+                    items: 1,
+                },
+                768 : {
+                    items: 2,
+                },
+                992 : {
+                    items: 2,
+                }
             }
-        }
-    });
+        });
+    }
     
 /*=========================================================================
     wow Settings

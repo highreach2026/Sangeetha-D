@@ -1189,11 +1189,20 @@ span:hover, a:hover, b {
 }
 
 /* Services */
+.services-item {
+    height: 100%;
+    border: 1px solid #E8D8C6;
+    background-color: rgba(232, 216, 198, 0.25);
+}
 .services-item i {
     color: #B5814C;
 }
 .services-item:hover {
     background-color: #E8D8C6;
+}
+.skill-items .skill-item {
+    margin-bottom: 14px;
+    padding-bottom: 14px;
 }
 
 /* Portfolio */
