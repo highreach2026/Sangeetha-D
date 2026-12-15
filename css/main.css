@@ -1445,3 +1445,51 @@ footer p a,
 .project-cta-link:hover {
     color: #3B2A21;
 }
+
+
+/* Sidebar single-line logo & Portfolio extracted PDF images */
+.dl-fixed-sidebar .logo h1 {
+    font-size: 32px;
+    line-height: 1.2;
+    margin: 0;
+}
+.dl-fixed-sidebar .logo a,
+.dl-side-content > .logo h1 a {
+    white-space: nowrap;
+    display: inline-block;
+}
+.dl-fixed-sidebar .logo a span,
+.dl-side-content > .logo h1 span {
+    display: inline !important;
+    font-size: inherit !important;
+    letter-spacing: inherit !important;
+    color: #B5814C !important;
+    margin-top: 0 !important;
+}
+.dl-side-content > .logo {
+    background-color: #F9F5EE;
+    border-bottom: 1px solid #E8D8C6;
+}
+.portfolio-logo-box {
+    background-color: #ffffff;
+    border-bottom: 1px solid #E8D8C6;
+}
+.project-report-preview {
+    margin: 14px 0 12px;
+    border: 1px solid #E8D8C6;
+    border-radius: 4px;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+.project-report-preview a {
+    display: block;
+}
+.project-report-preview img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.25s ease;
+}
+.project-report-preview:hover img {
+    transform: scale(1.02);
+}
