@@ -506,6 +506,7 @@ h6 {
     border: 1px solid #2d2d2d;
     text-align: center;
     height: calc(100% - 30px);
+    align-items: center;
 }
 .contact-info-box i{
     color: #cba982;
@@ -1264,6 +1265,10 @@ span:hover, a:hover, b {
 .contact-info-box {
     background-color: #E8D8C6;
     border: 1px solid #C8B19A;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 .contact-info-box i {
     color: #B5814C;
