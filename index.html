@@ -367,7 +367,7 @@
                                                <img src="img/jobshop-report.png" alt="JobShop Instagram Performance Report (01 Aug - 12 Nov 2026)">
                                            </a>
                                        </div>
-                                       <a href="Reports/JobShop-Instagram-Performance-Report.pdf" target="_blank" rel="noopener" class="project-cta-link">View Full Performance Report &rarr;</a>
+                                       <a href="#report-jobshop" class="project-cta-link open-report-btn" data-report="jobshop">View Full Performance Report &rarr;</a>
                                    </div>
                                </div>
                             </div>
@@ -388,7 +388,7 @@
                                                <img src="img/sammprada-growth.png" alt="Sammprada Hospital Social Media Account Growth">
                                            </a>
                                        </div>
-                                       <a href="Reports/Sammprada-Hospital-October-2026-Performance-Report.pdf" target="_blank" rel="noopener" class="project-cta-link">View Full Case Study &rarr;</a>
+                                       <a href="#report-sammprada" class="project-cta-link open-report-btn" data-report="sammprada">View Full Case Study &rarr;</a>
                                    </div>
                                </div>
                             </div>
@@ -404,7 +404,7 @@
                                        <span class="project-tag">PROJECT 03 – FUN FIESTA</span>
                                        <h3>Fun Fiesta | Events &amp; Lifestyle</h3>
                                        <p>Contributed to the digital marketing and promotional campaign for Fun Fiesta – Winter Bliss, Edition 7, a lifestyle exhibition in Bengaluru bringing together homegrown brands, fashion, jewellery, food and small businesses. Handled social media strategy, content planning, Creative Direction &amp; Design Coordination, copywriting, reel concepts and exhibitor promotions. Worked on Instagram SEO, hashtag strategy, brand communication and Meta Ads campaign planning. The campaign focused on strengthening brand visibility, generating event awareness, promoting participating businesses and encouraging event footfall through strategic content, visual storytelling and audience-focused communication.</p>
-                                       <a href="Reports/Fun_Fiesta_Social_Media_Performance_Report.pdf" target="_blank" rel="noopener" class="project-cta-link">View Full Case Study &rarr;</a>
+                                       <a href="#report-funfiesta" class="project-cta-link open-report-btn" data-report="funfiesta">View Full Case Study &rarr;</a>
                                    </div>
                                </div>
                             </div>
@@ -428,6 +428,53 @@
                     </div>
                 </div>
             </section><!-- /.portfolio-section -->
+
+            <section id="report-viewer" class="report-viewer-section section-padding bd-bottom" style="display: none;">
+                <div class="container">
+                    <div class="report-toolbar">
+                        <div>
+                            <span class="section-eyebrow">Project Case Study &amp; Report</span>
+                            <h2 class="report-section-title">Performance Reports</h2>
+                        </div>
+                        <button type="button" id="close-report-viewer" class="report-close-btn">Close &times;</button>
+                    </div>
+                    <div class="report-tabs">
+                        <button type="button" class="report-tab-btn" data-report="jobshop">01. JobShop</button>
+                        <button type="button" class="report-tab-btn" data-report="sammprada">02. Sammprada Hospital</button>
+                        <button type="button" class="report-tab-btn" data-report="funfiesta">03. Fun Fiesta</button>
+                    </div>
+
+                    <div id="report-jobshop" class="report-panel" style="display: none;">
+                        <div class="report-panel-header">
+                            <h3>JobShop — Instagram Performance Report</h3>
+                            <a href="Reports/JobShop-Instagram-Performance-Report.pdf" download class="default-btn report-download-btn">Download PDF <i class="ti-download"></i></a>
+                        </div>
+                        <div class="pdf-frame-wrap">
+                            <iframe data-src="Reports/JobShop-Instagram-Performance-Report.pdf#view=FitH" class="pdf-embed-frame" title="JobShop Instagram Performance Report"></iframe>
+                        </div>
+                    </div>
+
+                    <div id="report-sammprada" class="report-panel" style="display: none;">
+                        <div class="report-panel-header">
+                            <h3>Sammprada Hospital — October 2026 Performance Report</h3>
+                            <a href="Reports/Sammprada-Hospital-October-2026-Performance-Report.pdf" download class="default-btn report-download-btn">Download PDF <i class="ti-download"></i></a>
+                        </div>
+                        <div class="pdf-frame-wrap">
+                            <iframe data-src="Reports/Sammprada-Hospital-October-2026-Performance-Report.pdf#view=FitH" class="pdf-embed-frame" title="Sammprada Hospital October 2026 Performance Report"></iframe>
+                        </div>
+                    </div>
+
+                    <div id="report-funfiesta" class="report-panel" style="display: none;">
+                        <div class="report-panel-header">
+                            <h3>Fun Fiesta — Social Media Performance Report</h3>
+                            <a href="Reports/Fun_Fiesta_Social_Media_Performance_Report.pdf" download class="default-btn report-download-btn">Download PDF <i class="ti-download"></i></a>
+                        </div>
+                        <div class="pdf-frame-wrap">
+                            <iframe data-src="Reports/Fun_Fiesta_Social_Media_Performance_Report.pdf#view=FitH" class="pdf-embed-frame" title="Fun Fiesta Social Media Performance Report"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </section><!-- /.report-viewer-section -->
             
             <!--section class="cta-section section-padding bd-bottom">
                 <div class="container">

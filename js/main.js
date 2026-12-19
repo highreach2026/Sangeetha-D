@@ -136,5 +136,45 @@ $(function () {
         onPageChange: null, // function(pageIndex) that is called when page is changed
         topOffset: 0 // offste (in px) for fixed top navigation
     });
+    // Inline Project Report Viewer
+    function openProjectReport(reportId, shouldScroll) {
+        var $section = $('#report-viewer');
+        var $panel = $('#report-' + reportId);
+        if (!$panel.length) return;
+
+        $section.slideDown(250);
+        $('.report-panel').hide();
+        $panel.fadeIn(200);
+
+        $('.report-tab-btn').removeClass('active');
+        $('.report-tab-btn[data-report="' + reportId + '"]').addClass('active');
+
+        var $iframe = $panel.find('iframe[data-src]');
+        if ($iframe.length && !$iframe.attr('src')) {
+            $iframe.attr('src', $iframe.attr('data-src'));
+        }
+
+        if (shouldScroll) {
+            $('html, body').animate({
+                scrollTop: $section.offset().top - 20
+            }, 500);
+        }
+    }
+
+    $('.open-report-btn').on('click', function (e) {
+        e.preventDefault();
+        openProjectReport($(this).data('report'), true);
+    });
+
+    $('.report-tab-btn').on('click', function () {
+        openProjectReport($(this).data('report'), false);
+    });
+
+    $('#close-report-viewer').on('click', function () {
+        $('#report-viewer').slideUp(250);
+        $('html, body').animate({
+            scrollTop: $('#portfolios').offset().top - 20
+        }, 400);
+    });
  
 });

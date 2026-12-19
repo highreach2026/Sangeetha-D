@@ -1498,3 +1498,96 @@ footer p a,
 .project-report-preview:hover img {
     transform: scale(1.02);
 }
+
+
+/* Inline Project PDF Report Viewer Section */
+.report-viewer-section {
+    background-color: #F9F5EE;
+}
+.report-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.report-section-title {
+    margin-bottom: 0;
+}
+.report-close-btn {
+    background-color: #E8D8C6;
+    color: #3B2A21;
+    border: 1px solid #C8B19A;
+    padding: 8px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.report-close-btn:hover {
+    background-color: #3B2A21;
+    color: #F9F5EE;
+    border-color: #3B2A21;
+}
+.report-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #E8D8C6;
+}
+.report-tab-btn {
+    background-color: #E8D8C6;
+    color: #3B2A21;
+    border: 1px solid #C8B19A;
+    padding: 9px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.report-tab-btn:hover,
+.report-tab-btn.active {
+    background-color: #B5814C;
+    color: #F9F5EE;
+    border-color: #B5814C;
+}
+.report-panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+.report-panel-header h3 {
+    font-size: 30px;
+    margin-bottom: 0;
+    color: #3B2A21;
+}
+.report-download-btn {
+    line-height: 38px;
+    padding: 0 22px;
+}
+.pdf-frame-wrap {
+    background-color: #ffffff;
+    border: 1px solid #C8B19A;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 6px 24px rgba(59, 42, 33, 0.08);
+}
+.pdf-embed-frame {
+    width: 100%;
+    height: 760px;
+    border: none;
+    display: block;
+}
+@media screen and (max-width: 767px) {
+    .pdf-embed-frame {
+        height: 520px;
+    }
+}
